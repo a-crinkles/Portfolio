@@ -1,4 +1,4 @@
-import type { Skill, Project, Experience } from '../types'
+import type { Skill, Project } from '../types'
 
 export const skills: Skill[] = [
   { name: 'HTML', icon: '<HTML>' },
@@ -51,28 +51,5 @@ export const projects: Project[] = [
     embed: 'https://embed.figma.com/proto/ZnpVmOkeHk7Vl8eFV98OXX/Bus-Reservation-Prototype--Community-?node-id=370-2&p=f&scaling=contain&content-scaling=fixed&page-id=0%3A1&embed-host=share',
     github: '#',
     demo: '#'
-  }
-]
-
-export const experiences: Experience[] = [
-  {
-    title: 'Senior Full Stack Developer',
-    company: 'Tech Innovations Inc.',
-    period: '2022 - Present',
-    description: [
-      'Led development of scalable web applications serving 100K+ users',
-      'Architected cloud infrastructure reducing costs by 40%',
-      'Mentored team of 5 junior developers'
-    ]
-  },
-  {
-    title: 'Software Developer',
-    company: 'Digital Solutions',
-    period: '2018 - 2020',
-    description: [
-      'Developed responsive web applications using React and Node.js',
-      'Optimized database queries improving performance by 50%',
-      'Collaborated in agile development environment'
-    ]
   }
 ]

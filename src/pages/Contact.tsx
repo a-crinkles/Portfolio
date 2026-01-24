@@ -10,9 +10,25 @@ export default function Contact() {
 
         <div className="contact-content">
           <div className="contact-left">
+            <div className="abstract-icon">
+              <svg viewBox="0 0 100 100">
+                <rect x="20" y="20" width="60" height="60" fill="none" stroke="black" strokeWidth="2"/>
+                <circle cx="50" cy="50" r="15" fill="none" stroke="black" strokeWidth="1"/>
+              </svg>
+            </div>
+            <div className="connect-element">
+              <div className="connect-dot"></div>
+              <div className="connect-line"></div>
+              <div className="connect-text">Get In Touch</div>
+            </div>
+          </div>
+
+          <div className="contact-main">
             <p className="contact-text">
-              I'm always open to discussing new projects, creative ideas,
-              or opportunities to be part of your visions.
+            I’m always open to discussing new projects, creative ideas, or opportunities to be 
+            part of your vision. Whether you’re looking to build something from scratch, improve an 
+            existing product, or collaborate on innovative solutions, I’d be happy to connect and 
+            explore how we can work together to bring your ideas to life.
             </p>
             <div className="contact-links">
               <a href="mailto:xyrillelopez5@gmail.com" className="contact-link">
@@ -25,20 +41,7 @@ export default function Contact() {
           </div>
 
           <div className="contact-right">
-            <form className="contact-form">
-              <div className="form-group">
-                <input type="text" placeholder="Name" className="form-input" />
-              </div>
-              <div className="form-group">
-                <input type="email" placeholder="Email" className="form-input" />
-              </div>
-              <div className="form-group">
-                <textarea placeholder="Message" rows={5} className="form-input"></textarea>
-              </div>
-              <button type="submit" className="cta-button">
-                Send Message <span className="arrow">///</span>
-              </button>
-            </form>
+            <div className="vertical-year">2026</div>
           </div>
         </div>
       </div>

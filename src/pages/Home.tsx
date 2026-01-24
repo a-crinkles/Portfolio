@@ -83,9 +83,9 @@ export default function Home({ scrollToSection }: HomeProps) {
             <div className="bar"></div>
             <div className="bar"></div>
           </div>
-          <h1 className="hero-title">Your Ultimate Solution For Digital Excellence</h1>
+          <h1 className="hero-title">Showcasing my skills through real-world development projects</h1>
           <p className="hero-description">
-            When innovation meets expertise___there's no room for compromise on quality and performance.////
+            Exploring web development through hands-on projects
           </p>
           <button className="cta-button" onClick={() => scrollToSection('projects')}>
             View Projects <span className="arrow">///</span>
@@ -96,8 +96,8 @@ export default function Home({ scrollToSection }: HomeProps) {
           <div className="feature-strip">
             <div className="chevron-left">&lt;&lt;&lt;</div>
             <div className="features">
-              <div className="feature-item">Cutting-Edge Technology,</div>
-              <div className="feature-item">Uncompromising Quality</div>
+              <div className="feature-item">Designing and developing</div>
+              <div className="feature-item">practical web solutions</div>
             </div>
             <div className="chevron-right">&gt;&gt;&gt;</div>
           </div>

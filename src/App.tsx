@@ -5,17 +5,16 @@ import Home from './pages/Home'
 import About from './pages/About'
 import Projects from './pages/Projects'
 import Skills from './pages/Skills'
-import Experience from './pages/Experience'
 import Contact from './pages/Contact'
 import Footer from './pages/Footer'
-import { skills, projects, experiences } from './data'
+import { skills, projects } from './data'
 
 function App() {
   const [activeSection, setActiveSection] = useState('home')
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'projects', 'experience', 'contact']
+      const sections = ['home', 'about', 'projects', 'contact']
       const scrollPosition = window.scrollY + 200
 
       for (const section of sections) {
@@ -48,7 +47,6 @@ function App() {
       <About />
       <Projects projects={projects} />
       <Skills skills={skills} />
-      <Experience experiences={experiences} />
       <Contact />
       <Footer />
     </div>

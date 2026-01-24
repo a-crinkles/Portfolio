@@ -21,11 +21,7 @@ export default function Navigation({ activeSection, scrollToSection }: Navigatio
         
         <div className="nav-center">
           <div className="abstract-logo">
-            <svg viewBox="0 0 100 100" className="logo-svg">
-              <circle cx="50" cy="50" r="45" fill="none" stroke="black" strokeWidth="2"/>
-              <path d="M 25 50 Q 50 30, 75 50" fill="none" stroke="black" strokeWidth="2"/>
-              <path d="M 25 50 Q 50 70, 75 50" fill="none" stroke="black" strokeWidth="2"/>
-            </svg>
+            <img src="/logo1.png" alt="Logo" className="logo-svg" width={300} height={300} />
           </div>
         </div>
       </div>

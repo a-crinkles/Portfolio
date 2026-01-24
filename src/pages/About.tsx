@@ -36,22 +36,22 @@ export default function About() {
             </p>
             <div className="stats-grid">
               <div className="stat">
-                <div className="stat-number">50+</div>
+                <div className="stat-number">4</div>
                 <div className="stat-label">Projects</div>
               </div>
               <div className="stat">
-                <div className="stat-number">5+</div>
+                <div className="stat-number">4</div>
                 <div className="stat-label">Years</div>
               </div>
               <div className="stat">
-                <div className="stat-number">100K+</div>
-                <div className="stat-label">Users</div>
+                <div className="stat-number">July 2026</div>
+                <div className="stat-label">Expected Graduation</div>
               </div>
             </div>
           </div>
 
           <div className="about-right">
-            <div className="vertical-year">2019</div>
+            <div className="vertical-year">2026</div>
           </div>
         </div>
       </div>
