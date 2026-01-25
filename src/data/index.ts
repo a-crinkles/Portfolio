@@ -30,7 +30,7 @@ export const projects: Project[] = [
     role: 'UI Designer & Front-End Developer | Academic Project',
     description: 'Designed and developed responsive User and Admin web dashboards and a Driver mobile application, ensuring consistent UI/UX, intuitive navigation, and accessible design across platforms. Prioritized user experience, accessibility, and ease of use for different roles. Assisted in backend integration to support application functionality and data flow across the system.',
     technologies: ['React', 'Next.js', 'Tailwind'],
-    embed: 'https://embed.figma.com/proto/AYVLBrqAn0WdO7gvNUroGK/Lopez_Pawsible-Companion?node-id=226-869&p=f&scaling=scale-down&content-scaling=fixed&page-id=22%3A10&starting-point-node-id=114%3A184&show-proto-sidebar=1&embed-host=share',
+    video: 'Ads2Go.mp4',
     github: '#',
     demo: '#'
   },
@@ -39,7 +39,7 @@ export const projects: Project[] = [
     role: 'UI/UX Designer | Personal Project',
     description: 'A personal design project focused on creating an intuitive and user-friendly interface for a pet companion application. Designed comprehensive prototypes using Figma, emphasizing user experience, visual design, and interactive elements. Explored modern design patterns and accessibility considerations to create an engaging digital experience.',
     technologies: ['Figma', 'UI/UX Design', 'Prototyping'],
-    embed: 'https://embed.figma.com/proto/AYVLBrqAn0WdO7gvNUroGK/Lopez_Pawsible-Companion?node-id=114-184&p=f&scaling=min-zoom&content-scaling=fixed&page-id=22%3A10&starting-point-node-id=114%3A184&show-proto-sidebar=1&embed-host=share',
+    video: 'Pawsible.mp4',
     github: '#',
     demo: '#'
   },
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     role: 'UI/UX Designer | Group Academic Project',
     description: 'A collaborative academic project focused on designing a comprehensive bus reservation system prototype. Worked as part of a team to create user-friendly interfaces for booking and managing bus reservations. Utilized Figma to develop interactive prototypes with emphasis on user flow, accessibility, and intuitive navigation for both passengers and administrators.',
     technologies: ['Figma', 'UI/UX Design', 'Prototyping'],
-    embed: 'https://embed.figma.com/proto/ZnpVmOkeHk7Vl8eFV98OXX/Bus-Reservation-Prototype--Community-?node-id=370-2&p=f&scaling=contain&content-scaling=fixed&page-id=0%3A1&embed-host=share',
+    video: 'Bus Reservation.mp4',
     github: '#',
     demo: '#'
   }
