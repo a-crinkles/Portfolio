@@ -21,7 +21,6 @@ export const projects: Project[] = [
     role: 'Front-End Developer | Academic Project',
     description: 'Developed the front-end of a web-based system for tracking and managing auction items. Contributed to front-end development using React with a modular, component-based structure. Assisted in data handling and UI logic to support auction tracking and management features.',
     technologies: ['React', 'Next.js', 'Tailwind'],
-    video: 'Bus Reservation.mp4',
     github: '#',
     demo: '#'
   },
